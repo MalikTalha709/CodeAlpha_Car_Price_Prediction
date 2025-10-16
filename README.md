@@ -129,7 +129,7 @@ Integrate real-time car data APIs
 👨‍💻 Author
 Malik Talha
 Data Science Intern | Machine Learning
-📧 Email: [maliktalha1515@gmail.com]
+📧 Email: maliktalha1515@gmail.com
 📍 Location: Pakistan
 
 🏁 Conclusion
