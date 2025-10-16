@@ -59,7 +59,7 @@ Performed extensive EDA to understand relationships between features and car pri
 
 ## 🤖 Machine Learning Models Used
 
-| Model | Type | R² Score |
+| Model | Type | 
 |--------|------|----------|
 | Linear Regression | Baseline |
 | Random Forest Regressor | Ensemble |
